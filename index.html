@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>QUIZ APP</h1>
+
+    <div class="controls">
+      Difficulty:
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+
+      Category:
+      <select id="category">
+        <option value="9">General Knowledge</option>
+        <option value="17">Science</option>
+        <option value="21">Sports</option>
+        <option value="18">Computers</option>
+      </select>
+
+      <button onclick="startQuiz()">Start Quiz</button>
+      <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+    </div>
+
+    <div id="quiz-box">
+      <p class="question-number">Question <span id="current-question">1</span></p>
+      <p id="timer">Time Left: 15s</p>
+      <h2 id="question">Loading Question...</h2>
+      <div id="answers" class="answer-container"></div>
+      <button id="next-btn">Next Question</button>
+    </div>
+
+    <div id="result-box" class="hide">
+      <h2>Your Score</h2>
+      <p id="score-text"></p>
+      <p id="highScore"></p>
+      <button id="restart-btn">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
